@@ -11,6 +11,7 @@ List of open source web-based XR projects.
 * Supermedium: https://github.com/supermedium
 * Shane's editor: https://github.com/shaneharris/shanes-editor
 * Three.js: https://github.com/mrdoob/three.js/
+* AArcade Metaverse : https://github.com/smsithlord/AArcade-Source
 
 Other related works:
 
