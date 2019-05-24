@@ -1,6 +1,5 @@
 List of open source web-based XR projects.
 
-
 * Exokit: https://exokit.org/
 * Monado: https://monado.dev/
 * A-Frame: https://aframe.io/
@@ -12,3 +11,7 @@ List of open source web-based XR projects.
 * Supermedium: https://github.com/supermedium
 * Shane's editor: https://github.com/shaneharris/shanes-editor
 * Three.js: https://github.com/mrdoob/three.js/
+
+Other related works:
+
+* https://purl.org/rzr/digitaltwins-webthings-iotjs-20190512rzr# PoC on Web Digital twins (ping @rzr if any interest)
